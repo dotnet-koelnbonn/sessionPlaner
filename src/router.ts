@@ -7,7 +7,6 @@ import Speaker from '@/speakers/Speaker.vue';
 import Sessions from '@/sessions/Sessions.vue';
 import SessionDetail from '@/sessions/Session.vue';
 import Favorites from '@/favorites/Favorites.vue';
-import { Session } from 'inspector';
 
 Vue.use(Router)
 

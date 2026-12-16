@@ -3,7 +3,7 @@ import { ISessionState, ISessionGroup } from './types';
 import { IApiResult, ISession, IAppState, IDisplaySession } from '../maintypes';
 import { sessions } from '@/sessions';
 import { SSL_OP_ALL } from 'constants';
-import * as moment from 'moment';
+import moment from 'moment';
 import * as services from './sessionService';
 import * as dataService from '../services/dataService';
 

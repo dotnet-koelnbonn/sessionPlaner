@@ -6,7 +6,6 @@ import { speakers } from "./speakers/index";
 import { sessions } from "./sessions/index";
 import { favorites } from "./favorites/index";
 import { ApiResultConverter } from "@/services/dataService";
-import { stat } from "fs";
 import  app from './app/index';
 
 
