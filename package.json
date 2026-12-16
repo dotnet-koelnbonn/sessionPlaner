@@ -21,7 +21,7 @@
     "moment": "^2.29.4",
     "node-sass": "^9.0.0",
     "sass-loader": "^13.3.2",
-    "typescript": "^3.8.3",
+    "typescript": "^4.9.5",
     "vue-template-compiler": "^2.6.11",
     "vuex-class": "^0.3.2"
   },
@@ -29,5 +29,11 @@
     "> 1%",
     "last 2 versions",
     "not ie <= 8"
-  ]
+  ],
+  "overrides": {
+    "websocket-driver": "0.8.3",
+    "fork-ts-checker-webpack-plugin": {
+      "minimatch": "3.1.5"
+    }
+  }
 }
