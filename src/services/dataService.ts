@@ -1,5 +1,5 @@
 import * as types from "../maintypes";
-import * as moment from "moment";
+import moment from "moment";
 import { speakers } from "@/speakers";
 
 async function loadData(url: string): Promise<types.IApiResult> {
